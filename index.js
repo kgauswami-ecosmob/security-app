@@ -36,7 +36,7 @@ app.get('/users/search', (req, res) => {
 app.post('/login', (req, res) => {
   const { username, password } = req.body;
 
-  const query = `SELECT * FROM users WHERE username = '${username}' AND password = '${password}'`;
+  const query = `SELECT * FROM users WHERE username = '${username}' AND password = '${password}' --`;
 
   try {
     const user = db.prepare(query).get();
